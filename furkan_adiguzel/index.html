@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Seesaw Simulation</title>
-    <link rel="stylesheet" href="style_phase1.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
         <h1>Seesaw Simulation</h1>
-        <p class="instructions">Data Model & Physics</p>
+        <p class="instructions">Click anywhere on the seesaw plank to drop objects</p>
         
         <div class="seesaw-container">
             <div class="plank" id="plank">
@@ -17,8 +17,25 @@
             </div>
             <div class="pivot"></div>
         </div>
+
+        <!-- Weight Display -->
+        <div class="weight-display">
+            <div class="weight-left">
+                <span class="weight-label">Left Side:</span>
+                <span class="weight-value" id="leftWeight">0</span> kg
+            </div>
+            <div class="weight-right">
+                <span class="weight-label">Right Side:</span>
+                <span class="weight-value" id="rightWeight">0</span> kg
+            </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button id="resetButton" class="reset-btn">Reset Seesaw</button>
+        </div>
     </div>
 
-    <script src="script_phase2.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
